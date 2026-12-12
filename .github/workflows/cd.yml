@@ -71,13 +71,12 @@ jobs:
           set -ex
           cd "$SRC_DIR"
           # Sandbox
-          git fetch https://chromium.googlesource.com/chromium/src refs/changes/20/4935120/15 && git cherry-pick FETCH_HEAD
+          git fetch https://chromium.googlesource.com/chromium/src refs/changes/20/4935120/17 && git cherry-pick FETCH_HEAD
           # Swiftshader
           git -C third_party/swiftshader fetch https://swiftshader.googlesource.com/SwiftShader refs/changes/29/75929/2 && git -C third_party/swiftshader cherry-pick FETCH_HEAD
           # V8
           # FFmpeg
           # Pdfium
-          git -C third_party/pdfium fetch --no-filter --no-tags https://pdfium.googlesource.com/pdfium refs/changes/50/161950/1 && git -C third_party/pdfium cherry-pick FETCH_HEAD
           # Installer
           # TFLite: https://github.com/tensorflow/tensorflow/pull/129519
           git -C third_party/tflite/src fetch https://github.com/tensorflow/tensorflow.git cc7b11be2d8cadaecbc09b691b01ddab074f8d3d && git -C third_party/tflite/src cherry-pick FETCH_HEAD
