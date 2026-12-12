@@ -77,7 +77,6 @@ jobs:
           # V8
           # FFmpeg
           # Pdfium
-          git -C third_party/pdfium fetch --no-filter --no-tags https://pdfium.googlesource.com/pdfium refs/changes/50/161950/1 && git -C third_party/pdfium cherry-pick FETCH_HEAD
           # Installer
           # TFLite: https://github.com/tensorflow/tensorflow/pull/129519
           git -C third_party/tflite/src fetch https://github.com/tensorflow/tensorflow.git cc7b11be2d8cadaecbc09b691b01ddab074f8d3d && git -C third_party/tflite/src cherry-pick FETCH_HEAD
