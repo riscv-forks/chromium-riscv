@@ -60,6 +60,8 @@ jobs:
           # FFmpeg
           # Base
           git fetch https://chromium.googlesource.com/chromium/src refs/changes/37/8129837/1 && git cherry-pick FETCH_HEAD
+          # cpuinfo
+          git fetch https://chromium.googlesource.com/chromium/src refs/changes/23/8970423/1 && git cherry-pick FETCH_HEAD
           # QUICHE
           # Pdfium
           # TFLite: https://github.com/tensorflow/tensorflow/pull/129519
